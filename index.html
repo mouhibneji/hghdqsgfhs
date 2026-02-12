@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FMJ Library - Online Book Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>FMJ Digital Library</h1>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="" class="active" data-category="all">All Books</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search books by title or author...">
+            </div>
+            <div class="stats">
+                <p>Showing <span id="bookCount">0</span> books</p>
+            </div>
+        </section>
+
+        <section class="books-section">
+            <h2>Book Catalog</h2>
+            <div id="booksList" class="books-grid">
+            </div>
+        </section>
+
+        <aside class="order-section">
+            <div class="order-box">
+                <h2>Your Order</h2>
+                <div id="orderList" class="order-items">
+                    <p class="empty-order">Your order is empty</p>
+                </div>
+                <div class="order-total">
+                    <p>Total Books: <span id="totalBooks">0</span></p>
+                    <button id="checkoutBtn" class="checkout-btn" disabled>
+                        Checkout
+                    </button>
+                </div>
+            </div>
+            
+            <div id="bookDetailsModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal">&times;</span>
+                    <div id="modalBookContent">
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 FMJ Digital Library. CS200 Web Development Project.</p>
+            <p>Team Project - Group Members: [Farouk/Mouhib/Jed]</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
